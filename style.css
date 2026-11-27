@@ -1,0 +1,8 @@
+/* Experiment 10 (Netlify) - small extra style on top of Bootstrap */
+html {
+  scroll-behavior: smooth;
+}
+
+.card:hover {
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
